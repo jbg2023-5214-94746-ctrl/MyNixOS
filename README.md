@@ -1,0 +1,2 @@
+# MyNixOS
+NyxOS .dotfiles
